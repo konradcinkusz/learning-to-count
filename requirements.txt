@@ -3,4 +3,4 @@
 # standard library only. fontTools is not imported directly; matplotlib
 # brings it in as a dependency.
 matplotlib==3.11.2
-numpy==2.5.5
+numpy==2.6.0
